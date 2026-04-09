@@ -1,0 +1,16 @@
+export const palette = {
+  canvas: '#08191d',
+  panel: '#102b31',
+  panelElevated: '#143840',
+  panelMuted: '#0d2429',
+  accent: '#88e0cb',
+  accentWarm: '#f4b57a',
+  accentStrong: '#7dd8f1',
+  text: '#eff9f6',
+  textMuted: '#90a9a1',
+  border: 'rgba(255,255,255,0.08)',
+  overlay: 'rgba(255,255,255,0.04)',
+  danger: '#ff8c7a',
+  warning: '#f6d184',
+  success: '#66d3a6',
+} as const;
